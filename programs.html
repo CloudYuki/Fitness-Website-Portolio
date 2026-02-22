@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programs — APEX FITNESS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Oswald:wght@300;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css" />
+  <link rel="stylesheet" href="programs.css" />
+</head>
+<body>
+
+  <nav class="nav" id="navbar">
+    <a href="index.html" class="nav-logo">APEX<span>FIT</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="programs.html" class="active">Programs</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta">Join Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <p class="section-eyebrow">WHAT WE OFFER</p>
+      <h1>Our <em>Programs</em></h1>
+      <p>Every goal deserves a dedicated path. Choose yours.</p>
+    </div>
+  </section>
+
+  <!-- FILTER TABS -->
+  <section class="programs-section section">
+    <div class="container">
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="strength">Strength</button>
+        <button class="filter-btn" data-filter="cardio">Cardio</button>
+        <button class="filter-btn" data-filter="recovery">Recovery</button>
+        <button class="filter-btn" data-filter="endurance">Endurance</button>
+      </div>
+
+      <div class="programs-list" id="programsList">
+
+        <div class="prog-card reveal" data-category="strength">
+          <div class="prog-card-left">
+            <div class="prog-icon">🔥</div>
+            <div class="prog-tag strength">Strength</div>
+          </div>
+          <div class="prog-card-body">
+            <h3>Strength & Power</h3>
+            <p>12-week periodized strength training program built around the big lifts — squat, bench, deadlift, press. Progressive overload principles drive consistent gains.</p>
+            <ul class="prog-details">
+              <li>⏱ 3–5 sessions/week</li>
+              <li>👤 All levels</li>
+              <li>🎯 Muscle & Strength</li>
+            </ul>
+          </div>
+          <div class="prog-card-right">
+            <div class="prog-price">$89<span>/mo</span></div>
+            <a href="contact.html" class="btn btn-primary">Enroll</a>
+          </div>
+        </div>
+
+        <div class="prog-card reveal" data-category="strength">
+          <div class="prog-card-left">
+            <div class="prog-icon">💪</div>
+            <div class="prog-tag strength">Strength</div>
+          </div>
+          <div class="prog-card-body">
+            <h3>Hypertrophy Lab</h3>
+            <p>Volume-focused hypertrophy training designed for maximum muscle growth. Split programming, targeted isolation, and advanced techniques like drop sets and supersets.</p>
+            <ul class="prog-details">
+              <li>⏱ 4–6 sessions/week</li>
+              <li>👤 Intermediate+</li>
+              <li>🎯 Muscle Mass</li>
+            </ul>
+          </div>
+          <div class="prog-card-right">
+            <div class="prog-price">$99<span>/mo</span></div>
+            <a href="contact.html" class="btn btn-primary">Enroll</a>
+          </div>
+        </div>
+
+        <div class="prog-card reveal" data-category="cardio">
+          <div class="prog-card-left">
+            <div class="prog-icon">⚡</div>
+            <div class="prog-tag cardio">Cardio</div>
+          </div>
+          <div class="prog-card-body">
+            <h3>HIIT & Conditioning</h3>
+            <p>Short, intense workouts that push you to your max. Burn fat, build cardiovascular capacity, and improve athletic performance with structured interval training.</p>
+            <ul class="prog-details">
+              <li>⏱ 3–4 sessions/week</li>
+              <li>👤 All levels</li>
+              <li>🎯 Fat Loss & Fitness</li>
+            </ul>
+          </div>
+          <div class="prog-card-right">
+            <div class="prog-price">$75<span>/mo</span></div>
+            <a href="contact.html" class="btn btn-primary">Enroll</a>
+          </div>
+        </div>
+
+        <div class="prog-card reveal" data-category="cardio">
+          <div class="prog-card-left">
+            <div class="prog-icon">🏋️</div>
+            <div class="prog-tag cardio">Cardio</div>
+          </div>
+          <div class="prog-card-body">
+            <h3>Metabolic Burn</h3>
+            <p>Combine resistance training and cardio for maximum calorie burn. Circuit-style programming that keeps your heart rate elevated throughout each session.</p>
+            <ul class="prog-details">
+              <li>⏱ 4 sessions/week</li>
+              <li>👤 Beginner–Intermediate</li>
+              <li>🎯 Weight Loss</li>
+            </ul>
+          </div>
+          <div class="prog-card-right">
+            <div class="prog-price">$79<span>/mo</span></div>
+            <a href="contact.html" class="btn btn-primary">Enroll</a>
+          </div>
+        </div>
+
+        <div class="prog-card reveal" data-category="recovery">
+          <div class="prog-card-left">
+            <div class="prog-icon">🧘</div>
+            <div class="prog-tag recovery">Recovery</div>
+          </div>
+          <div class="prog-card-body">
+            <h3>Mobility & Recovery</h3>
+            <p>Systematic mobility work, deep stretching, and guided recovery techniques. Essential for injury prevention and peak athletic performance.</p>
+            <ul class="prog-details">
+              <li>⏱ 2–3 sessions/week</li>
+              <li>👤 All levels</li>
+              <li>🎯 Flexibility & Recovery</li>
+            </ul>
+          </div>
+          <div class="prog-card-right">
+            <div class="prog-price">$65<span>/mo</span></div>
+            <a href="contact.html" class="btn btn-primary">Enroll</a>
+          </div>
+        </div>
+
+        <div class="prog-card reveal" data-category="endurance">
+          <div class="prog-card-left">
+            <div class="prog-icon">🏃</div>
+            <div class="prog-tag endurance">Endurance</div>
+          </div>
+          <div class="prog-card-body">
+            <h3>Endurance Elite</h3>
+            <p>Structured aerobic development from 5K to full marathon. Zone-based training, VO2 max work, and periodized long-run progressions tailored to your pace.</p>
+            <ul class="prog-details">
+              <li>⏱ 4–6 sessions/week</li>
+              <li>👤 All levels</li>
+              <li>🎯 Race Performance</li>
+            </ul>
+          </div>
+          <div class="prog-card-right">
+            <div class="prog-price">$85<span>/mo</span></div>
+            <a href="contact.html" class="btn btn-primary">Enroll</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-banner-content">
+      <h2>NOT SURE WHERE TO START?</h2>
+      <p>Book a free 30-minute consultation with one of our coaches.</p>
+      <a href="contact.html" class="btn btn-white">Book a Call</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">APEX<span>FIT</span></a>
+        <p>Forge your limits. Build your legacy.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Find Us</h4>
+        <p>123 Iron District<br>New York, NY 10001</p>
+        <p>hello@apexfit.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 APEX FITNESS. All rights reserved.</p></div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/programs.js"></script>
+</body>
+</html>

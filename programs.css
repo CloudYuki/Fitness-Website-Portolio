@@ -1,0 +1,150 @@
+/* =============================================
+   APEX FITNESS — Programs Page CSS
+   ============================================= */
+
+.programs-section { background: var(--black); }
+
+/* FILTER TABS */
+.filter-tabs {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+.filter-btn {
+  padding: 0.6rem 1.5rem;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 2px;
+  transition: all var(--transition);
+}
+.filter-btn:hover {
+  border-color: var(--accent);
+  color: var(--white);
+}
+.filter-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--black);
+}
+
+/* PROGRAM LIST */
+.programs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5px;
+  background: rgba(255,255,255,0.04);
+}
+
+.prog-card {
+  display: grid;
+  grid-template-columns: 140px 1fr auto;
+  gap: 0;
+  background: var(--dark);
+  transition: background var(--transition);
+  overflow: hidden;
+}
+.prog-card:hover { background: var(--dark2); }
+.prog-card.hidden { display: none; }
+
+.prog-card-left {
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  border-right: 1px solid rgba(255,255,255,0.05);
+}
+.prog-icon { font-size: 2.5rem; }
+.prog-tag {
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.8rem;
+  border-radius: 2px;
+  font-weight: 700;
+}
+.prog-tag.strength { background: rgba(255,60,47,0.15); color: #ff6b5e; }
+.prog-tag.cardio { background: rgba(232,255,0,0.12); color: var(--accent); }
+.prog-tag.recovery { background: rgba(100,200,255,0.12); color: #7ad4ff; }
+.prog-tag.endurance { background: rgba(150,255,150,0.12); color: #7dff9a; }
+
+.prog-card-body {
+  padding: 2.5rem 2.5rem;
+  border-right: 1px solid rgba(255,255,255,0.05);
+}
+.prog-card-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--white);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.03em;
+}
+.prog-card-body p {
+  font-size: 0.92rem;
+  color: var(--gray);
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+.prog-details {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.prog-details li {
+  font-size: 0.8rem;
+  color: var(--gray-light);
+  font-family: var(--font-heading);
+  letter-spacing: 0.05em;
+}
+
+.prog-card-right {
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+  min-width: 160px;
+  text-align: center;
+}
+.prog-price {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--white);
+}
+.prog-price span {
+  font-size: 1rem;
+  color: var(--gray);
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+  .prog-card {
+    grid-template-columns: 1fr;
+  }
+  .prog-card-left {
+    flex-direction: row;
+    padding: 1.5rem;
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .prog-card-body {
+    padding: 1.5rem;
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .prog-card-right {
+    padding: 1.5rem;
+    flex-direction: row;
+    justify-content: space-between;
+    min-width: unset;
+  }
+  .prog-details { flex-direction: column; gap: 0.5rem; }
+}
